@@ -7,6 +7,8 @@ SQL (PostgreSQL) investigation of two questions: **why are shipments late**, and
 | A. Late shipments | Public dataset (DataCo, Kaggle) | Hypothesis testing to a root cause |
 | B. Receiving discrepancies | Simulated by `scripts/generate_receiving_log.py` | The investigation method: spot a spike, drill down, build a case list |
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Data
 
 - **Public:** [DataCo Smart Supply Chain](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis) (Kaggle): 180,519 order items, 65,752 orders, 2015–2018. Not included (95 MB); download it from Kaggle. It is a public practice dataset, not a company's live operations: its patterns look generated (for example, each value of actual shipping days appears in almost exactly 20% of orders of a shipping mode), so the findings describe this dataset.
