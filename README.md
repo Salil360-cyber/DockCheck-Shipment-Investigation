@@ -20,11 +20,11 @@ Flat 53-column file → 6 linked tables: `customers`, `products`, `orders`, `ord
 
 ## Part A findings (public DataCo data)
 
-- **57.3%** of shipped orders were late (36,048 of 62,897).
+- **57.3%** of shipped orders were late (36,048 of 62,897; canceled and suspected-fraud orders are left out).
 - Market and time are not the cause: late rate 56.5–57.7% across markets and 56.5–58.7% across quarters.
 - Shipping mode is: **every First Class order took 2 days against a 1-day promise (100% late)**. Second Class averaged 4.0 days, the same as Standard, against a 2-day promise (80% late).
 - A 1-day First Class promise is never met in this data. With realistic promises (2 days First Class, 4 days Second Class) the late rate would be **34.3%**. Delivery does not get faster; this shows how much of "late" comes from the promise itself, so either the promise or the process has to change.
-- **52.1%** of canceled orders were flagged as suspected fraud.
+- **52.1%** of the 2,855 orders that were canceled or blocked were flagged as suspected fraud (1,488 suspected fraud and 1,367 canceled).
 
 ## Part B results (simulated receiving log)
 
